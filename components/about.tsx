@@ -16,11 +16,11 @@ export function About() {
         <Reveal className="lg:col-span-5" direction="left" delay={0}>
           <div className="group relative aspect-[4/5] w-full overflow-hidden rounded-2xl">
             <Image
-              src="/images/portrait.png"
+              src="/Photos/photo8.jpeg"
               alt="Portrait de Jean Hanniel, photographe et designer graphique"
               fill
               sizes="(max-width: 1024px) 100vw, 40vw"
-              className="object-cover grayscale transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+              className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
             />
             {/* Red bottom bar */}
             <span
@@ -43,8 +43,7 @@ export function About() {
 
           <Reveal direction="up" delay={100}>
             <h2 className="font-serif text-4xl font-normal leading-tight text-balance text-black lg:text-5xl">
-              Une double sensibilité, entre l&apos;objectif et la grille
-              typographique.
+              À propos de Jean Hanniel.
             </h2>
           </Reveal>
 
@@ -53,13 +52,13 @@ export function About() {
               <p>
                 Je m&apos;appelle Jean Hanniel. Photographe et
                 designer, je navigue entre ces deux disciplines pour
-                donner aux marques et aux gens une image cohérente et sincère.
+                donner aux marques et aux clients une image cohérente et sincère.
               </p>
               <p>
                 Chaque projet commence par une conversation, une intention.
-                Qu&apos;il s&apos;agisse de capturer la lumière d&apos;un mariage
-                ou de dessiner l&apos;identité d&apos;une maison de créateurs, je
-                cherche la justesse plutôt que l&apos;effet.
+                Qu&apos;il s&apos;agisse de capturer un instant, la lumière d&apos;un mariage
+                ou de construire une identité, je
+                cherche la justesse.
               </p>
             </div>
           </Reveal>

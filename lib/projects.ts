@@ -40,7 +40,7 @@ export const projects: Project[] = [
     title: 'Maison Éclat',
     description:
       'Identité visuelle pour une marque de parfumerie artisanale lyonnaise — logo, packaging et direction artistique.',
-    src: '/images/work-design-1.png',
+    src: '/Photos/design1.png',
     alt: 'Identité visuelle Maison Éclat',
     category: 'design',
     year: '2025',
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     title: 'Atelier Nord',
     description:
       'Direction artistique et packaging pour une maison de design scandinave, entre minimalisme et chaleur.',
-    src: '/images/work-design-2.png',
+    src: '/Photos/design2.png',
     alt: 'Direction artistique Atelier Nord',
     category: 'design',
     year: '2025',
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     title: 'Festival Lumière',
     description:
       'Affichage et signalétique pour un festival de cinéma indépendant — une identité graphique vivante et lumineuse.',
-    src: '/images/work-design-3.png',
+    src: '/Photos/design3.png',
     alt: 'Affichage Festival Lumière',
     category: 'design',
     year: '2024',
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     title: 'Café Rivage',
     description:
       'Branding complet pour un coffee shop de quartier : logo, menu, vitrine et réseaux sociaux.',
-    src: '/images/work-design-1.png',
+    src: '/Photos/design4.png',
     alt: 'Branding Café Rivage',
     category: 'design',
     year: '2024',
@@ -80,7 +80,7 @@ export const projects: Project[] = [
     title: 'Éditions Silencieuses',
     description:
       'Couvertures et mise en page pour une maison d\'édition indépendante, entre typographie et espace blanc.',
-    src: '/images/work-design-2.png',
+    src: '/Photos/design5.png',
     alt: 'Éditions Silencieuses',
     category: 'design',
     year: '2024',
@@ -90,7 +90,7 @@ export const projects: Project[] = [
     title: 'Studio Forme',
     description:
       'Charte graphique et supports digitaux pour un atelier d\'architecture contemporaine.',
-    src: '/images/work-design-3.png',
+    src: '/Photos/design6.png',
     alt: 'Charte graphique Studio Forme',
     category: 'design',
     year: '2023',
@@ -100,7 +100,7 @@ export const projects: Project[] = [
     title: 'Camille & Lucas',
     description:
       'Reportage intimiste dans les vignobles du Beaujolais — une journée capturée en lumière naturelle.',
-    src: '/images/work-photo-1.png',
+    src: '/Photos/photo1.jpg',
     alt: 'Mariage Camille et Lucas',
     category: 'photo',
     year: '2025',
@@ -110,7 +110,7 @@ export const projects: Project[] = [
     title: 'Portrait Éditorial',
     description:
       'Série studio pour une publication mode indépendante, entre contraste et sensibilité.',
-    src: '/images/work-photo-2.png',
+    src: '/Photos/photo2.jpg',
     alt: 'Portrait éditorial',
     category: 'photo',
     year: '2025',
@@ -120,7 +120,7 @@ export const projects: Project[] = [
     title: 'Famille Dubois',
     description:
       'Séance lifestyle en lumière naturelle — des instants sincères, loin des poses figées.',
-    src: '/images/work-photo-3.png',
+    src: '/Photos/photo3.png',
     alt: 'Séance famille Dubois',
     category: 'photo',
     year: '2024',
@@ -130,7 +130,7 @@ export const projects: Project[] = [
     title: 'Corporate Nexa',
     description:
       'Portraits professionnels pour une startup tech — image de marque humaine et moderne.',
-    src: '/images/work-photo-1.png',
+    src: '/Photos/photo4.jpg',
     alt: 'Portraits Corporate Nexa',
     category: 'photo',
     year: '2024',
@@ -140,7 +140,7 @@ export const projects: Project[] = [
     title: 'Anniversaire Solstice',
     description:
       'Célébration familiale capturée en noir et blanc, entre émotion et détails du quotidien.',
-    src: '/images/work-photo-2.png',
+    src: '/Photos/photo5.png',
     alt: 'Anniversaire Solstice',
     category: 'photo',
     year: '2024',
@@ -150,7 +150,7 @@ export const projects: Project[] = [
     title: 'Landscape Auvergne',
     description:
       'Série documentaire sur les paysages volcaniques — lumière, matière et silence.',
-    src: '/images/work-photo-3.png',
+    src: '/Photos/photo6.png',
     alt: 'Paysages Auvergne',
     category: 'photo',
     year: '2023',

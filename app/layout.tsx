@@ -26,7 +26,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: 'Jean Hanniel — Designer Graphique & Photographe',
   description:
-    'Portfolio d\'Jean Hanniel, photographe et designer graphique basée à Lyon. Direction artistique, identité visuelle et photographie de mariage.',
+    'Portfolio de Jean Hanniel, photographe et designer graphique basé à Abidjan, Côte d\'Ivoire. Direction artistique, identité visuelle et photographie de mariage.',
   generator: 'v0.app',
 }
 

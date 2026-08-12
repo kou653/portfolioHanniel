@@ -114,7 +114,7 @@ export function Hero() {
         >
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] border border-black/5">
             <Image
-              src="/images/portrait.png"
+              src="/Photos/photo8.jpeg"
               alt="Portrait de Jean Hanniel — photographe et designer graphique"
               fill
               priority

@@ -1,3 +1,5 @@
+import { HomeLink } from './home-link'
+
 export function SiteFooter() {
   const year = new Date().getFullYear()
 
@@ -9,8 +11,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-12 lg:px-10">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>
-            <a
-              href="/#top"
+            <HomeLink
               className="group flex items-center gap-2 font-bold uppercase tracking-[0.15em] text-white text-xl"
               style={{ fontFamily: 'var(--font-display)' }}
             >
@@ -20,33 +21,48 @@ export function SiteFooter() {
                 aria-hidden
               />
               JEAN HANNIEL
-            </a>
+            </HomeLink>
             <p className="mt-3 max-w-xs text-pretty text-sm leading-relaxed text-white/40">
               Photographe &amp; designer graphique. Direction artistique, image
-              et identité, depuis Lyon.
+              et identité, depuis Abidjan, Côte d&apos;Ivoire.
             </p>
           </div>
 
           <nav className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
             {[
-              { label: 'Accueil', href: '/#top' },
+              { label: 'Accueil', href: '/', home: true },
               { label: 'À propos', href: '/#apropos' },
               { label: 'Services', href: '/#services' },
               { label: 'Contact', href: '/#contact' },
-            ].map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                className="group relative text-white/40 transition-colors duration-200 hover:text-white"
-              >
-                {item.label}
-                <span
-                  className="absolute -bottom-0.5 left-0 h-px w-0 transition-all duration-300 group-hover:w-full"
-                  style={{ background: 'var(--red)' }}
-                  aria-hidden
-                />
-              </a>
-            ))}
+            ].map((item) =>
+              item.home ? (
+                <HomeLink
+                  key={item.label}
+                  href={item.href}
+                  className="group relative text-white/40 transition-colors duration-200 hover:text-white"
+                >
+                  {item.label}
+                  <span
+                    className="absolute -bottom-0.5 left-0 h-px w-0 transition-all duration-300 group-hover:w-full"
+                    style={{ background: 'var(--red)' }}
+                    aria-hidden
+                  />
+                </HomeLink>
+              ) : (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  className="group relative text-white/40 transition-colors duration-200 hover:text-white"
+                >
+                  {item.label}
+                  <span
+                    className="absolute -bottom-0.5 left-0 h-px w-0 transition-all duration-300 group-hover:w-full"
+                    style={{ background: 'var(--red)' }}
+                    aria-hidden
+                  />
+                </a>
+              ),
+            )}
           </nav>
         </div>
 

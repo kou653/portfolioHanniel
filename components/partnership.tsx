@@ -3,13 +3,13 @@ import { Reveal } from './reveal'
 
 export function Partnership() {
   return (
-    <section id="services" className="relative flex w-full flex-col items-center justify-center overflow-hidden py-16 md:py-24 mb-16 md:mb-24">
+    <section id="services" className="relative flex min-h-[28rem] w-full flex-col items-center justify-center overflow-hidden py-16 md:min-h-[32rem] md:py-24 mb-16 md:mb-24">
       <Image
-        src="/images/partnership.png"
-        alt="Soft blurred grayscale bridal veil"
+        src="/Photos/design7.jpg"
+        alt="Arrière-plan section collaboration"
         fill
         sizes="100vw"
-        className="object-cover grayscale"
+        className="object-cover object-center grayscale"
       />
       <div className="absolute inset-0 bg-black/30" />
 

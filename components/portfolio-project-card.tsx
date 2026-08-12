@@ -42,7 +42,7 @@ export function PortfolioProjectCard({
             alt={alt}
             fill
             sizes={sizes}
-            className="object-cover grayscale transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03] group-hover:grayscale-0"
+            className="object-cover transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
           />
 
           <div className="absolute inset-0 flex items-end bg-gradient-to-t from-black/50 via-black/0 to-transparent p-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100">

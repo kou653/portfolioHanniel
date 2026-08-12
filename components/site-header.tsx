@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from 'react'
 import { cn } from '@/lib/utils'
+import { HomeLink } from './home-link'
 
 const nav = [
-  { label: 'Accueil', href: '/#top' },
+  { label: 'Accueil', href: '/', home: true },
   { label: 'À propos', href: '/#apropos' },
   { label: 'Portfolio', href: '/#portfolio' },
   { label: 'Services', href: '/#services' },
@@ -33,8 +34,7 @@ export function SiteHeader() {
     >
       <div className="flex items-center justify-between gap-6 px-6 py-4 md:px-8">
         {/* Logo */}
-        <a
-          href="/#top"
+        <HomeLink
           className="group flex items-center gap-2 font-bold uppercase tracking-[0.18em] text-black text-sm"
           style={{ fontFamily: 'var(--font-display)' }}
         >
@@ -45,27 +45,42 @@ export function SiteHeader() {
             aria-hidden
           />
           JEAN HANNIEL
-        </a>
+        </HomeLink>
 
         {/* Nav */}
         <nav
           className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-8 md:flex"
           aria-label="Primary"
         >
-          {nav.map((item) => (
-            <a
-              key={item.label}
-              href={item.href}
-              className="group relative text-sm text-black/50 transition-colors duration-200 hover:text-black"
-            >
-              {item.label}
-              <span
-                className="absolute -bottom-0.5 left-0 h-px w-0 transition-all duration-300 group-hover:w-full"
-                style={{ background: 'var(--red)' }}
-                aria-hidden
-              />
-            </a>
-          ))}
+          {nav.map((item) =>
+            item.home ? (
+              <HomeLink
+                key={item.label}
+                href={item.href}
+                className="group relative text-sm text-black/50 transition-colors duration-200 hover:text-black"
+              >
+                {item.label}
+                <span
+                  className="absolute -bottom-0.5 left-0 h-px w-0 transition-all duration-300 group-hover:w-full"
+                  style={{ background: 'var(--red)' }}
+                  aria-hidden
+                />
+              </HomeLink>
+            ) : (
+              <a
+                key={item.label}
+                href={item.href}
+                className="group relative text-sm text-black/50 transition-colors duration-200 hover:text-black"
+              >
+                {item.label}
+                <span
+                  className="absolute -bottom-0.5 left-0 h-px w-0 transition-all duration-300 group-hover:w-full"
+                  style={{ background: 'var(--red)' }}
+                  aria-hidden
+                />
+              </a>
+            ),
+          )}
         </nav>
 
         {/* CTA */}
