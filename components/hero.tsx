@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { HeroCta } from './hero-cta'
 
 const graphiqueStyle = {
   fontFamily: 'var(--font-display)',
@@ -101,23 +102,7 @@ export function Hero() {
                 style={{ background: 'var(--red)', animationFillMode: 'both' }}
                 aria-hidden
               />
-              <div className="flex flex-wrap justify-center gap-4">
-                <a
-                  href="#portfolio"
-                  className="group relative inline-flex w-fit items-center gap-2 overflow-hidden rounded-full bg-black px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.1em] text-white transition-all duration-300"
-                >
-                  <span className="relative z-10">Un designer</span>
-                  <span className="relative z-10 transition-transform duration-300 group-hover:translate-x-1">→</span>
-                  <span className="absolute inset-0 -translate-x-full bg-[var(--red)] transition-transform duration-300 group-hover:translate-x-0" />
-                </a>
-                <a
-                  href="#portfolio"
-                  className="group inline-flex w-fit items-center gap-2 rounded-full border border-black px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.1em] text-black transition-all duration-300 hover:border-[var(--red)] hover:text-[var(--red)]"
-                >
-                  Un photographe
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-                </a>
-              </div>
+              <HeroCta />
             </div>
           </div>
         </div>

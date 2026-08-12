@@ -1,6 +1,7 @@
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
 import { Portfolio } from '@/components/portfolio'
+import { PortfolioCategoryProvider } from '@/components/portfolio-category-provider'
 import { CuratedVows } from '@/components/curated-vows'
 import { Partnership } from '@/components/partnership'
 import { About } from '@/components/about'
@@ -13,8 +14,10 @@ export default function Page() {
     <>
       <SiteHeader />
       <main>
-        <Hero />
-        <Portfolio />
+        <PortfolioCategoryProvider>
+          <Hero />
+          <Portfolio />
+        </PortfolioCategoryProvider>
         <CuratedVows />
         <About />
         <Partnership />

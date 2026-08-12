@@ -1,17 +1,16 @@
 'use client'
 
-import { useState } from 'react'
 import Link from 'next/link'
 import { Reveal } from './reveal'
 import { PortfolioProjectCard } from './portfolio-project-card'
+import { usePortfolioCategory } from './portfolio-category-provider'
 import {
   categories,
   getFeaturedProjects,
-  type ProjectCategory,
 } from '@/lib/projects'
 
 export function Portfolio() {
-  const [active, setActive] = useState<ProjectCategory>('design')
+  const { active, setActive } = usePortfolioCategory()
   const current = categories.find((c) => c.id === active)!
   const works = getFeaturedProjects(active, 3)
 
