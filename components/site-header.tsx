@@ -4,11 +4,11 @@ import { useEffect, useState } from 'react'
 import { cn } from '@/lib/utils'
 
 const nav = [
-  { label: 'Accueil', href: '#top' },
-  { label: 'À propos', href: '#apropos' },
-  { label: 'Portfolio', href: '#portfolio' },
-  { label: 'Services', href: '#services' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Accueil', href: '/#top' },
+  { label: 'À propos', href: '/#apropos' },
+  { label: 'Portfolio', href: '/#portfolio' },
+  { label: 'Services', href: '/#services' },
+  { label: 'Contact', href: '/#contact' },
 ]
 
 export function SiteHeader() {
@@ -34,7 +34,7 @@ export function SiteHeader() {
       <div className="flex items-center justify-between gap-6 px-6 py-4 md:px-8">
         {/* Logo */}
         <a
-          href="#top"
+          href="/#top"
           className="group flex items-center gap-2 font-bold uppercase tracking-[0.18em] text-black text-sm"
           style={{ fontFamily: 'var(--font-display)' }}
         >
@@ -70,7 +70,7 @@ export function SiteHeader() {
 
         {/* CTA */}
         <a
-          href="#contact"
+          href="/#contact"
           className="group relative overflow-hidden rounded-full bg-black px-5 py-2 text-xs font-bold uppercase tracking-[0.12em] text-white transition-colors duration-300 md:px-6"
         >
           <span className="relative z-10">Travaillons ensemble</span>

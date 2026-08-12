@@ -2,36 +2,18 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { Reveal } from './reveal'
-
-const categories = [
-  {
-    id: 'design',
-    label: 'Design Graphique',
-    number: '01',
-    description: 'Identités visuelles, direction artistique et systèmes graphiques conçus pour durer.',
-    works: [
-      { src: '/images/work-design-1.png', alt: 'Projet de design graphique 1' },
-      { src: '/images/work-design-2.png', alt: 'Projet de design graphique 2' },
-      { src: '/images/work-design-3.png', alt: 'Projet de design graphique 3' },
-    ],
-  },
-  {
-    id: 'photo',
-    label: 'Photographie',
-    number: '02',
-    description: 'Portraits, mariages et éditoriaux capturés avec une sensibilité documentaire.',
-    works: [
-      { src: '/images/work-photo-1.png', alt: 'Projet de photographie 1' },
-      { src: '/images/work-photo-2.png', alt: 'Projet de photographie 2' },
-      { src: '/images/work-photo-3.png', alt: 'Projet de photographie 3' },
-    ],
-  },
-]
+import {
+  categories,
+  getFeaturedProjects,
+  type ProjectCategory,
+} from '@/lib/projects'
 
 export function Portfolio() {
-  const [active, setActive] = useState<'design' | 'photo'>('design')
+  const [active, setActive] = useState<ProjectCategory>('design')
   const current = categories.find((c) => c.id === active)!
+  const works = getFeaturedProjects(active, 3)
 
   return (
     <section id="portfolio" className="bg-white">
@@ -44,7 +26,7 @@ export function Portfolio() {
           {categories.map((cat) => (
             <button
               key={cat.id}
-              onClick={() => setActive(cat.id as 'design' | 'photo')}
+              onClick={() => setActive(cat.id)}
               className={[
                 'relative flex items-center gap-3 rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] transition-all duration-300 sm:px-8',
                 active === cat.id
@@ -78,13 +60,13 @@ export function Portfolio() {
           <p className="mx-auto max-w-md text-pretty text-sm leading-relaxed text-black/55 sm:text-base">
             {current.description}
           </p>
-          <a
-            href="#contact"
+          <Link
+            href={active === 'design' ? '/portfolio/design' : '/portfolio/photo'}
             className="group mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-black/30 transition-colors duration-200 hover:text-[var(--red)]"
           >
             Voir tous les projets
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </a>
+          </Link>
         </div>
       </div>
 
@@ -93,8 +75,8 @@ export function Portfolio() {
 
         {/* Image grid */}
         <div className="grid grid-cols-1 gap-6 px-6 pt-6 pb-6 md:grid-cols-3 md:px-8">
-          {current.works.map((work, i) => (
-            <Reveal key={work.src} delay={i * 100} direction="up">
+          {works.map((work, i) => (
+            <Reveal key={work.slug} delay={i * 100} direction="up">
               <div className="group relative aspect-[4/5] w-full cursor-pointer overflow-hidden rounded-2xl border border-black/[0.04] bg-black/[0.02] shadow-[0_8px_30px_rgba(0,0,0,0.04)] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_20px_40px_rgba(0,0,0,0.08)] md:aspect-[3/4]">
                 <Image
                   src={work.src}
@@ -106,7 +88,7 @@ export function Portfolio() {
                 {/* Hover overlay */}
                 <div className="absolute inset-0 flex items-end bg-black/0 p-5 opacity-0 transition-all duration-500 group-hover:bg-black/35 group-hover:opacity-100">
                   <span className="text-xs uppercase tracking-[0.2em] text-white/80">
-                    Voir le projet
+                    {work.title}
                   </span>
                 </div>
                 {/* Red sweep line */}

@@ -1,5 +1,13 @@
 import Image from 'next/image'
 
+const graphiqueStyle = {
+  fontFamily: 'var(--font-display)',
+  fontSize: 'clamp(3rem,10vw,8.5rem)',
+  lineHeight: 0.92,
+  WebkitTextStroke: 'clamp(1.5px,0.18vw,2.5px) #0a0a0a',
+  color: 'transparent',
+} as const
+
 export function Hero() {
   return (
     <section className="relative w-full overflow-hidden bg-white">
@@ -18,7 +26,7 @@ export function Hero() {
       />
 
       {/* ── Main layout ── */}
-      <div className="relative flex min-h-screen flex-col md:flex-row mb-[200px]">
+      <div className="relative flex min-h-screen flex-col md:flex-row mb-[100px]">
 
         {/* LEFT: giant typographic block */}
         <div className="relative z-10 flex flex-col justify-center pt-28 pb-10 pl-6 md:w-[64%] md:pl-8 md:pt-32 md:pb-16">
@@ -49,13 +57,7 @@ export function Hero() {
             >
               <span
                 className="block font-bold uppercase tracking-tight"
-                style={{
-                  fontFamily: 'var(--font-display)',
-                  fontSize: 'clamp(3rem,10vw,8.5rem)',
-                  lineHeight: 0.92,
-                  WebkitTextStroke: 'clamp(1.5px,0.18vw,2.5px) #0a0a0a',
-                  color: 'transparent',
-                }}
+                style={graphiqueStyle}
               >
                 GRAPHIQUE
               </span>
@@ -80,33 +82,43 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Thin red separator */}
+          {/* Separator + CTA — centered on GRAPHIQUE width */}
           <div
-            className="my-8 h-px w-16 animate-expand-width delay-500"
-            style={{ background: 'var(--red)', animationFillMode: 'both' }}
-            aria-hidden
-          />
-
-          {/* CTA buttons */}
-          <div
-            className="flex flex-wrap gap-4 animate-fade-up delay-500"
+            className="mt-8 w-fit animate-fade-up delay-500"
             style={{ animationFillMode: 'both' }}
           >
-            <a
-              href="#portfolio"
-              className="group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-black px-6 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-white transition-all duration-300 hover:pr-8"
-            >
-              <span className="relative z-10">Vous cherchez un designer</span>
-              <span className="relative z-10 transition-transform duration-300 group-hover:translate-x-1">→</span>
-              <span className="absolute inset-0 -translate-x-full bg-[var(--red)] transition-transform duration-300 group-hover:translate-x-0" />
-            </a>
-            <a
-              href="#portfolio"
-              className="group inline-flex items-center gap-2 rounded-full border border-black px-6 py-3 text-sm font-semibold uppercase tracking-[0.12em] text-black transition-all duration-300 hover:border-[var(--red)] hover:text-[var(--red)]"
-            >
-              Vous cherchez un photographe
-              <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-            </a>
+            <div className="h-0 w-fit overflow-hidden opacity-0" aria-hidden>
+              <span
+                className="block font-bold uppercase tracking-tight"
+                style={graphiqueStyle}
+              >
+                GRAPHIQUE
+              </span>
+            </div>
+            <div className="relative left-1/2 flex w-max -translate-x-1/2 flex-col items-center gap-8">
+              <div
+                className="h-px w-16 animate-expand-width delay-500"
+                style={{ background: 'var(--red)', animationFillMode: 'both' }}
+                aria-hidden
+              />
+              <div className="flex flex-wrap justify-center gap-4">
+                <a
+                  href="#portfolio"
+                  className="group relative inline-flex w-fit items-center gap-2 overflow-hidden rounded-full bg-black px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.1em] text-white transition-all duration-300"
+                >
+                  <span className="relative z-10">Un designer</span>
+                  <span className="relative z-10 transition-transform duration-300 group-hover:translate-x-1">→</span>
+                  <span className="absolute inset-0 -translate-x-full bg-[var(--red)] transition-transform duration-300 group-hover:translate-x-0" />
+                </a>
+                <a
+                  href="#portfolio"
+                  className="group inline-flex w-fit items-center gap-2 rounded-full border border-black px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.1em] text-black transition-all duration-300 hover:border-[var(--red)] hover:text-[var(--red)]"
+                >
+                  Un photographe
+                  <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 

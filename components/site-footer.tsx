@@ -10,7 +10,7 @@ export function SiteFooter() {
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>
             <a
-              href="#top"
+              href="/#top"
               className="group flex items-center gap-2 font-bold uppercase tracking-[0.15em] text-white text-xl"
               style={{ fontFamily: 'var(--font-display)' }}
             >
@@ -29,10 +29,10 @@ export function SiteFooter() {
 
           <nav className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
             {[
-              { label: 'Accueil', href: '#top' },
-              { label: 'À propos', href: '#apropos' },
-              { label: 'Services', href: '#services' },
-              { label: 'Contact', href: '#contact' },
+              { label: 'Accueil', href: '/#top' },
+              { label: 'À propos', href: '/#apropos' },
+              { label: 'Services', href: '/#services' },
+              { label: 'Contact', href: '/#contact' },
             ].map((item) => (
               <a
                 key={item.label}
