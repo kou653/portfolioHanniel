@@ -4,7 +4,9 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import type { ComponentProps } from 'react'
 
-type HomeLinkProps = ComponentProps<typeof Link>
+type HomeLinkProps = Omit<ComponentProps<typeof Link>, 'href'> & {
+  href?: ComponentProps<typeof Link>['href']
+}
 
 export function HomeLink({ href = '/', onClick, ...props }: HomeLinkProps) {
   const pathname = usePathname()
