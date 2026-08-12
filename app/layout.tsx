@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Inter, Cormorant_Garamond, Space_Grotesk } from 'next/font/google'
+import { Inter, DM_Serif_Display, Space_Grotesk } from 'next/font/google'
 import './globals.css'
 
 const inter = Inter({
@@ -9,10 +9,10 @@ const inter = Inter({
   display: 'swap',
 })
 
-const cormorant = Cormorant_Garamond({
+const dmSerifDisplay = DM_Serif_Display({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-cormorant',
+  weight: '400',
+  variable: '--font-dm-serif',
   display: 'swap',
 })
 
@@ -41,7 +41,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="fr" className={`light ${inter.variable} ${cormorant.variable} ${spaceGrotesk.variable}`}>
+    <html lang="fr" className={`light ${inter.variable} ${dmSerifDisplay.variable} ${spaceGrotesk.variable}`}>
       <body className="bg-background font-sans antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}

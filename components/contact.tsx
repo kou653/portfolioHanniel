@@ -20,7 +20,7 @@ export function Contact() {
         </Reveal>
 
         <Reveal direction="up" delay={100}>
-          <h2 className="font-serif text-4xl font-medium leading-tight text-balance text-black lg:text-5xl">
+          <h2 className="font-serif text-4xl font-normal leading-tight text-balance text-black lg:text-5xl">
             Prêt à donner vie à votre projet ?
           </h2>
         </Reveal>

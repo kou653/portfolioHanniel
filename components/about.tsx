@@ -42,7 +42,7 @@ export function About() {
           </Reveal>
 
           <Reveal direction="up" delay={100}>
-            <h2 className="font-serif text-4xl font-medium leading-tight text-balance text-black lg:text-5xl">
+            <h2 className="font-serif text-4xl font-normal leading-tight text-balance text-black lg:text-5xl">
               Une double sensibilité, entre l&apos;objectif et la grille
               typographique.
             </h2>
@@ -70,7 +70,7 @@ export function About() {
               {stats.map((s, i) => (
                 <div key={s.label} className="group">
                   <dt
-                    className="font-serif text-4xl font-medium transition-colors duration-300"
+                    className="font-serif text-4xl font-normal transition-colors duration-300"
                     style={{ color: i === 0 ? 'var(--red)' : 'oklch(0.08 0 0)' }}
                   >
                     {s.value}

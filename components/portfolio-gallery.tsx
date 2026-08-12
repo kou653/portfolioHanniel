@@ -39,7 +39,7 @@ export function PortfolioGallery({
         </Reveal>
 
         <Reveal direction="up" delay={160}>
-          <h1 className="mt-6 max-w-3xl font-serif text-4xl font-medium leading-tight text-balance text-black md:text-5xl lg:text-6xl">
+          <h1 className="mt-6 max-w-3xl font-serif text-4xl font-normal leading-tight text-balance text-black md:text-5xl lg:text-6xl">
             {category.label}
           </h1>
         </Reveal>

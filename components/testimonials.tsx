@@ -34,7 +34,7 @@ export function Testimonials() {
         </Reveal>
 
         <Reveal direction="up" delay={100}>
-          <h2 className="max-w-2xl font-serif text-4xl font-medium leading-tight text-balance text-white lg:text-5xl">
+          <h2 className="max-w-2xl font-serif text-4xl font-normal leading-tight text-balance text-white lg:text-5xl">
             Ce que disent celles et ceux avec qui j&apos;ai travaillé
           </h2>
         </Reveal>
