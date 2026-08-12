@@ -51,8 +51,8 @@ export function About() {
           <Reveal direction="up" delay={200}>
             <div className="mt-8 space-y-5 text-pretty leading-relaxed text-black/55">
               <p>
-                Je m&apos;appelle Jean Hanniel. Photographe de formation et
-                designer par passion, je navigue entre ces deux disciplines pour
+                Je m&apos;appelle Jean Hanniel. Photographe et
+                designer, je navigue entre ces deux disciplines pour
                 donner aux marques et aux gens une image cohérente et sincère.
               </p>
               <p>

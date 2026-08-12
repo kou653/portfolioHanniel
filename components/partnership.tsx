@@ -30,7 +30,7 @@ export function Partnership() {
               aria-hidden="true"
               className="my-8 font-serif text-2xl text-black/20"
             >
-              ✦
+              
             </p>
 
             <p className="mx-auto max-w-xs text-pretty text-base leading-relaxed text-black/55">
