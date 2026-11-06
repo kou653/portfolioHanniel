@@ -2,8 +2,8 @@ import Image from 'next/image'
 import { Reveal } from './reveal'
 
 const stats = [
-  { value: '3', label: "Ans d'expérience" },
-  { value: '40+', label: 'Projets livrés' },
+  { value: '2', label: "Ans d'expérience" },
+  { value: '25+', label: 'Projets livrés' },
   { value: '2', label: 'Métiers, une vision' },
 ]
 
