@@ -78,6 +78,9 @@ export function Portfolio() {
                 title={work.title}
                 index={i + 1}
                 sizes="(max-width: 768px) 100vw, 33vw"
+                priority={i === 0}
+                containerClassName="bg-black/[0.03]"
+                imageClassName={work.subcategory === 'logo' ? 'object-contain p-6' : 'object-cover'}
               />
             </Reveal>
           ))}

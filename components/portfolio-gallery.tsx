@@ -1,5 +1,3 @@
-'use client'
-
 import Link from 'next/link'
 import { Reveal } from './reveal'
 import { PortfolioProjectCard } from './portfolio-project-card'
@@ -16,6 +14,10 @@ export function PortfolioGallery({
   projects,
   otherCategory,
 }: PortfolioGalleryProps) {
+  const isDesign = category.id === 'design'
+  const affiches = isDesign ? projects.filter((p) => p.subcategory !== 'logo') : []
+  const logos = isDesign ? projects.filter((p) => p.subcategory === 'logo') : []
+
   return (
     <div className="bg-white pt-24 pb-20 md:pt-28 md:pb-28">
       <div className="mx-auto max-w-7xl px-6 md:px-8">
@@ -58,21 +60,83 @@ export function PortfolioGallery({
       </div>
 
       <div className="mx-auto mt-16 max-w-7xl px-6 md:mt-20 md:px-8">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6 lg:gap-8">
-          {projects.map((project, i) => (
-            <Reveal key={project.slug} delay={i * 80} direction="up">
-              <PortfolioProjectCard
-                src={project.src}
-                alt={project.alt}
-                title={project.title}
-                description={project.description}
-                year={project.year}
-                index={i + 1}
-                sizes="(max-width: 768px) 100vw, 33vw"
-              />
-            </Reveal>
-          ))}
-        </div>
+        {isDesign ? (
+          <div className="space-y-20">
+            {/* Section Affiches */}
+            <div>
+              <Reveal direction="left" delay={0}>
+                <div className="mb-8 flex items-center gap-3 text-left">
+                  <span className="h-px w-6" style={{ background: 'var(--red)' }} />
+                  <h2 className="font-display text-base font-bold uppercase tracking-[0.2em] text-black">
+                    Affiches ({affiches.length})
+                  </h2>
+                </div>
+              </Reveal>
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6 lg:gap-8">
+                {affiches.map((project, i) => (
+                  <Reveal key={project.slug} delay={i * 60} direction="up">
+                    <PortfolioProjectCard
+                      src={project.src}
+                      alt={project.alt}
+                      title={project.title}
+                      description={project.description}
+                      year={project.year}
+                      index={i + 1}
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                    />
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+
+            {/* Section Logos */}
+            <div>
+              <Reveal direction="left" delay={50}>
+                <div className="mb-8 flex items-center gap-3 text-left">
+                  <span className="h-px w-6" style={{ background: 'var(--red)' }} />
+                  <h2 className="font-display text-base font-bold uppercase tracking-[0.2em] text-black">
+                    Logos ({logos.length})
+                  </h2>
+                </div>
+              </Reveal>
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6 lg:gap-8">
+                {logos.map((project, i) => (
+                  <Reveal key={project.slug} delay={i * 60} direction="up">
+                    <PortfolioProjectCard
+                      src={project.src}
+                      alt={project.alt}
+                      title={project.title}
+                      description={project.description}
+                      year={project.year}
+                      index={i + 1}
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      containerClassName={project.bgBlack ? 'bg-[#0f0f0f]' : 'bg-black/[0.03]'}
+                      imageClassName="object-contain p-8"
+                      darkBackground={project.bgBlack}
+                      unoptimized={true}
+                    />
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-6 lg:gap-8">
+            {projects.map((project, i) => (
+              <Reveal key={project.slug} delay={i * 80} direction="up">
+                <PortfolioProjectCard
+                  src={project.src}
+                  alt={project.alt}
+                  title={project.title}
+                  description={project.description}
+                  year={project.year}
+                  index={i + 1}
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+              </Reveal>
+            ))}
+          </div>
+        )}
       </div>
 
       <div className="mx-auto mt-20 max-w-7xl border-t border-black/[0.06] px-6 pt-12 md:mt-28 md:px-8">

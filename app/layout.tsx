@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title: 'Jean Hanniel — Designer Graphique & Photographe',
   description:
     'Portfolio de Jean Hanniel, photographe et designer graphique basé à Abidjan, Côte d\'Ivoire. Direction artistique, identité visuelle et photographie de mariage.',
-  generator: 'v0.app',
+  generator: 'Jean Hanniel',
 }
 
 export const viewport: Viewport = {

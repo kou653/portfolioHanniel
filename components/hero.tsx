@@ -132,7 +132,7 @@ export function Hero() {
       {/* ── Scrolling ticker ── */}
       <div className="overflow-hidden border-y border-black/8 bg-white py-3">
         <div className="animate-ticker whitespace-nowrap text-[0.65rem] uppercase tracking-[0.3em] text-black/30" style={{ display: 'inline-block', width: 'max-content' }}>
-          {Array.from({ length: 8 }).map((_, i) => (
+          {Array.from({ length: 2 }).map((_, i) => (
             <span key={i} className="mx-10">
               Photographie &nbsp;✦&nbsp; Design Graphique &nbsp;✦&nbsp; Direction Artistique &nbsp;✦&nbsp; Identité Visuelle &nbsp;✦&nbsp; Photographie de Mariage
             </span>

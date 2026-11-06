@@ -9,7 +9,7 @@ const stats = [
 
 export function About() {
   return (
-    <section id="apropos" className="bg-white px-6 pb-16 md:pb-24">
+    <section id="apropos" className="section-deferred bg-white px-6 pb-16 md:pb-24">
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
 
         {/* Portrait */}
@@ -19,6 +19,7 @@ export function About() {
               src="/Photos/photo8.jpeg"
               alt="Portrait de Jean Hanniel, photographe et designer graphique"
               fill
+              loading="lazy"
               sizes="(max-width: 1024px) 100vw, 40vw"
               className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
             />

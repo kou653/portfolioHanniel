@@ -8,6 +8,12 @@ type PortfolioProjectCardProps = {
   sizes: string
   description?: string
   year?: string
+  priority?: boolean
+  imageClassName?: string
+  containerClassName?: string
+  /** Si true, l'overlay hover utilise un gradient clair pour les fonds sombres */
+  darkBackground?: boolean
+  unoptimized?: boolean
 }
 
 export function PortfolioProjectCard({
@@ -18,6 +24,11 @@ export function PortfolioProjectCard({
   sizes,
   description,
   year,
+  priority = false,
+  imageClassName = 'object-cover',
+  containerClassName = 'bg-black/[0.03]',
+  darkBackground = false,
+  unoptimized = false,
 }: PortfolioProjectCardProps) {
   return (
     <article className="group">
@@ -36,16 +47,19 @@ export function PortfolioProjectCard({
           </span>
         )}
 
-        <div className="relative aspect-[4/5] w-full overflow-hidden bg-black/[0.03] md:aspect-[3/4]">
+        <div className={`relative aspect-[4/5] w-full overflow-hidden ${containerClassName} md:aspect-[3/4]`}>
           <Image
             src={src}
             alt={alt}
             fill
             sizes={sizes}
-            className="object-cover transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+            priority={priority}
+            loading={priority ? undefined : 'lazy'}
+            unoptimized={unoptimized}
+            className={`${imageClassName} transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]`}
           />
 
-          <div className="absolute inset-0 flex items-end bg-gradient-to-t from-black/50 via-black/0 to-transparent p-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          <div className={`absolute inset-0 flex items-end ${darkBackground ? 'bg-gradient-to-t from-black/70 via-black/0 to-transparent' : 'bg-gradient-to-t from-black/50 via-black/0 to-transparent'} p-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100`}>
             <span className="text-xs uppercase tracking-[0.2em] text-white/90">
               {title}
             </span>

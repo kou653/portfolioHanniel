@@ -3,11 +3,12 @@ import { Reveal } from './reveal'
 
 export function Partnership() {
   return (
-    <section id="services" className="relative flex min-h-[28rem] w-full flex-col items-center justify-center overflow-hidden py-16 md:min-h-[32rem] md:py-24 mb-16 md:mb-24">
+    <section id="services" className="section-deferred relative flex min-h-[28rem] w-full flex-col items-center justify-center overflow-hidden py-16 md:min-h-[32rem] md:py-24 mb-16 md:mb-24">
       <Image
         src="/Photos/design7.jpg"
         alt="Arrière-plan section collaboration"
         fill
+        loading="lazy"
         sizes="100vw"
         className="object-cover object-center grayscale"
       />
@@ -26,14 +27,7 @@ export function Partnership() {
               Une collaboration artistique
             </h2>
 
-            <p
-              aria-hidden="true"
-              className="my-8 font-serif text-2xl text-black/20"
-            >
-              
-            </p>
-
-            <p className="mx-auto max-w-xs text-pretty text-base leading-relaxed text-black/55">
+            <p className="mt-6 mx-auto max-w-xs text-pretty text-base leading-relaxed text-black/55">
               De notre première discussion à la livraison de votre galerie, le processus est collaboratif et personnel
             </p>
 
