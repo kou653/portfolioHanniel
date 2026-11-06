@@ -1,6 +1,10 @@
+'use client'
+
+import { useState } from 'react'
 import Link from 'next/link'
 import { Reveal } from './reveal'
 import { PortfolioProjectCard } from './portfolio-project-card'
+import { ImageLightbox } from './image-lightbox'
 import type { Category, Project } from '@/lib/projects'
 
 type PortfolioGalleryProps = {
@@ -17,6 +21,14 @@ export function PortfolioGallery({
   const isDesign = category.id === 'design'
   const affiches = isDesign ? projects.filter((p) => p.subcategory !== 'logo') : []
   const logos = isDesign ? projects.filter((p) => p.subcategory === 'logo') : []
+
+  const [lightboxProjects, setLightboxProjects] = useState<Project[]>(projects)
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
+
+  const openLightbox = (list: Project[], index: number) => {
+    setLightboxProjects(list)
+    setLightboxIndex(index)
+  }
 
   return (
     <div className="bg-white pt-24 pb-20 md:pt-28 md:pb-28">
@@ -83,6 +95,7 @@ export function PortfolioGallery({
                       year={project.year}
                       index={i + 1}
                       sizes="(max-width: 768px) 100vw, 33vw"
+                      onClick={() => openLightbox(affiches, i)}
                     />
                   </Reveal>
                 ))}
@@ -114,6 +127,7 @@ export function PortfolioGallery({
                       imageClassName="object-contain p-8"
                       darkBackground={project.bgBlack}
                       unoptimized={true}
+                      onClick={() => openLightbox(logos, i)}
                     />
                   </Reveal>
                 ))}
@@ -132,6 +146,7 @@ export function PortfolioGallery({
                   year={project.year}
                   index={i + 1}
                   sizes="(max-width: 768px) 100vw, 33vw"
+                  onClick={() => openLightbox(projects, i)}
                 />
               </Reveal>
             ))}
@@ -157,6 +172,14 @@ export function PortfolioGallery({
           </Link>
         </Reveal>
       </div>
+
+      {/* ── Fullscreen Lightbox Modal ── */}
+      <ImageLightbox
+        projects={lightboxProjects}
+        currentIndex={lightboxIndex}
+        onClose={() => setLightboxIndex(null)}
+        onNavigate={(newIdx) => setLightboxIndex(newIdx)}
+      />
     </div>
   )
 }
