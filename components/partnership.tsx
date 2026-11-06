@@ -5,7 +5,7 @@ export function Partnership() {
   return (
     <section
       id="services"
-      className="section-deferred relative flex min-h-[36rem] md:min-h-[43rem] lg:min-h-[48rem] w-full flex-col items-center justify-end overflow-hidden pb-16 pt-24 md:pb-24 md:pt-36 mb-16 md:mb-24"
+      className="section-deferred relative flex min-h-[42rem] md:min-h-[50rem] lg:min-h-[56rem] w-full flex-col items-center justify-end overflow-hidden pb-20 pt-24 md:pb-28 md:pt-36 mb-16 md:mb-24"
     >
       <Image
         src="/Photos/design7.jpeg"

@@ -3,15 +3,15 @@ import { Reveal } from './reveal'
 const testimonials = [
   {
     quote:
-      'Jean a su capturer l\u2019âme de notre mariage sans jamais s\u2019imposer. Les photos sont d\u2019une justesse rare — nous les regardons encore chaque semaine.',
+      'J’ai particulièrement apprécié sa capacité à comprendre rapidement notre vision et à la traduire en propositions visuelles pertinentes.',
   },
   {
     quote:
-      'Notre nouvelle identité de marque a tout changé. Jean a traduit une idée floue en un système visuel élégant et parfaitement cohérent.',
+      'Au-delà de la réalisation graphique, il apporte une véritable réflexion à chaque projet. Il ne se contente pas de créer quelque chose de beau, il cherche à donner du sens à chaque élément.',
   },
   {
     quote:
-      'Rare de trouver quelqu\u2019un qui maîtrise à la fois l\u2019image et le graphisme. Le résultat était limpide, du shooting produit au packaging final.',
+      'Rare Une expérience très satisfaisante du début à la fin. Il sait mettre à l’aise, guider naturellement et trouver les bons angles.',
   },
 ]
 
